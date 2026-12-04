@@ -2,6 +2,11 @@
 
 All notable changes are recorded in this file. 
 
+## [1.2] - 2026-12-04
+
+- Added the questionnaire PDF document of the modals in Yakama Sahaptin generously provided by Prof Sharon Hargus (Washington).
+- Also added the yakama_sahaptin directry under language-data. Right now only the metadata file is there. We will add the CSV version of the data in due course. 
+
 ## [1.1.0] - 2026-04-02
 
 This is the stable version that is kept in Edinburgh DataShare with DOI: [https://doi.org/10.7488/ds/8104](https://doi.org/10.7488/ds/8104)
